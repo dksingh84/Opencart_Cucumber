@@ -1,0 +1,30 @@
+[INFO ] 2026-12-01 20:10:23.242 [main] BaseClass - Goto my account--> Click on Login..
+[DEBUG] 2026-12-01 20:10:24.002 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-12-01 20:10:24.005 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-12-01 20:10:24.007 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-12-01 20:10:33.619 [main] BaseClass - Goto my account--> Click on Login..
+[DEBUG] 2026-12-01 20:10:34.004 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-12-01 20:10:34.007 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-12-01 20:10:34.010 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-12-01 20:10:51.460 [main] BaseClass - Goto my account--> Click on Login..
+[DEBUG] 2026-12-01 20:10:51.843 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-12-01 20:10:51.845 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-12-01 20:10:51.848 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-12-01 20:11:01.534 [main] BaseClass - Goto my account--> Click on Login..
+[DEBUG] 2026-12-01 20:11:01.924 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-12-01 20:11:01.925 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-12-01 20:11:01.928 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-12-01 20:11:19.107 [main] BaseClass - Goto my account--> Click on Login..
+[DEBUG] 2026-12-01 20:11:19.408 [main] PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+[DEBUG] 2026-12-01 20:11:19.409 [main] PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+[DEBUG] 2026-12-01 20:11:19.410 [main] PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+[INFO ] 2026-12-01 20:15:11.450 [main] BaseClass - Goto my account--> Click on Login..
+[INFO ] 2026-12-01 20:15:12.217 [main] BaseClass - Entering Email and Password..
+[INFO ] 2026-12-01 20:15:12.485 [main] BaseClass - Clicked on login button..
+[INFO ] 2026-12-01 20:15:23.046 [main] BaseClass - Goto my account--> Click on Login..
+[INFO ] 2026-12-01 20:15:23.434 [main] BaseClass - Entering Email and Password..
+[INFO ] 2026-12-01 20:15:23.677 [main] BaseClass - Clicked on login button..
+[INFO ] 2026-12-01 20:17:38.255 [main] BaseClass - Goto my account--> Click on Login..
+[INFO ] 2026-12-01 20:20:46.925 [main] BaseClass - Goto my account--> Click on Login..
+[INFO ] 2026-12-01 20:20:47.272 [main] BaseClass - Entering Email and Password..
+[INFO ] 2026-12-01 20:20:47.521 [main] BaseClass - Clicked on login button..
